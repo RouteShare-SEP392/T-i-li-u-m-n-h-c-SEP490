@@ -1,0 +1,35 @@
+body {
+  background: #f3f7fa;
+}
+.site-header {
+  background: #15314a;
+  border-bottom: 3px solid #3ab2a4;
+  box-shadow: 0 3px 12px #15314a33;
+}
+.site-header a,
+.site-header summary {
+  color: #f0fbff !important;
+}
+.site-header a:hover,
+.site-header nav a[aria-current="page"] {
+  background: #26546b !important;
+  color: white !important;
+}
+.site-header .mobile-navigation nav {
+  background: #15314a;
+}
+.lp > section[data-page] {
+  background: #f3f7fa !important;
+}
+.course-skip {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  left: 1rem;
+  padding: .6rem 1rem;
+  background: white;
+  transform: translateY(-120%);
+}
+.course-skip:focus {
+  transform: translateY(0);
+}
